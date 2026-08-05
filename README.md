@@ -1,16 +1,66 @@
-## Hi there 👋
+# Olá! 👋 Eu sou Claudinei Carvalho
 
-<!--
-**cpcjr/cpcjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Back-End com experiência no desenvolvimento e manutenção de aplicações web, APIs e integrações.
 
-Here are some ideas to get you started:
+📊 Atualmente estou me preparando para iniciar uma pós-graduação em Ciência de Dados e Inteligência Artificial, direcionando minha carreira para Engenharia de Dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou apaixonado por tecnologia e por resolver problemas por meio de soluções simples e eficientes. Gosto de entender como as coisas funcionam, otimizar processos e aprender continuamente. Minha experiência profissional me proporcionou contato com desenvolvimento, suporte técnico, integrações entre sistemas, bancos de dados, chatbots e automações.
+
+Hoje meu foco é evoluir na área de Dados, aprofundando conhecimentos em Python, Machine Learning e Engenharia de Dados para construir soluções escaláveis e orientadas por dados.
+
+---
+
+## 🚀 Tecnologias
+
+### Back-End
+
+- Node.js
+- JavaScript (ES6+)
+- Express.js
+- Sequelize ORM
+- APIs REST
+- GraphQL
+- Webhooks
+
+### Banco de Dados
+
+- MySQL
+- MongoDB
+- SQL
+- Modelagem de Dados
+
+### Ferramentas
+
+- Git
+- Postman
+- PM2
+- Botpress
+
+### Atualmente estudando
+
+- Python para Machine Learning
+- Machine Learning
+- Pôs em Ciência de Dados e IA
+
+---
+
+## 📌 Projetos
+
+- 🐍 Python Machine Learning *(em desenvolvimento)*
+
+---
+
+## 🎯 Objetivos
+
+- Consolidar minha carreira em Engenharia de Dados, desenvolvendo soluções escaláveis para processamento e integração de dados.
+- Desenvolver pipelines e integrações de dados.
+- Criar soluções utilizando Python.
+- Aplicar Inteligência Artificial para resolver problemas reais.
+- Aprender continuamente e compartilhar conhecimento.
+
+---
+
+## 📫 Contato
+
+- 💼 LinkedIn: [Claudinei Carvalho](https://www.linkedin.com/in/ccarvalhojr/)
+- 📧 E-mail: claudineipcjr@gmail.com
