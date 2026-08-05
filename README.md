@@ -46,7 +46,7 @@ Hoje meu foco é evoluir na área de Dados, aprofundando conhecimentos em Python
 
 ## 📌 Projetos
 
-- 🐍 Python Machine Learning *(em desenvolvimento)*
+- 🐍 Python para Machine Learning *(em desenvolvimento)*
 
 ---
 
