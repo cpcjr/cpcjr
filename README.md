@@ -25,9 +25,9 @@ Hoje meu foco é evoluir na área de Dados, aprofundando conhecimentos em Python
 
 ### Banco de Dados
 
+- SQL
 - MySQL
 - MongoDB
-- SQL
 - Modelagem de Dados
 
 ### Ferramentas
@@ -41,8 +41,7 @@ Hoje meu foco é evoluir na área de Dados, aprofundando conhecimentos em Python
 
 - Python para Machine Learning
 - Machine Learning
-- Pôs em Ciência de Dados e IA
-
+- Pós-graduação em Ciência de Dados e Inteligência Artificial
 ---
 
 ## 📌 Projetos
