@@ -3,7 +3,7 @@ Eu sou Claudinei Carvalho!
 
 💻 Desenvolvedor Back-End com experiência no desenvolvimento e manutenção de aplicações web, APIs e integrações.
 
-📊 Atualmente estou me preparando para iniciar uma pós-graduação em Ciência de Dados e Inteligência Artificial, direcionando minha carreira para Engenharia de Dados.
+🎓 Formado em Análise e Desenvolvimento de Sistemas. Atualmente estou cursando uma pós-graduação em Ciência de Dados e Inteligência Artificial, ampliando minha base técnica para atuar na área de Dados.
 
 Sou apaixonado por tecnologia e por resolver problemas por meio de soluções simples e eficientes. Gosto de entender como as coisas funcionam, otimizar processos e aprender continuamente. Minha experiência profissional me proporcionou contato com desenvolvimento, suporte técnico, integrações entre sistemas, bancos de dados, chatbots e automações.
 
